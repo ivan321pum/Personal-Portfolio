@@ -71,6 +71,10 @@
     /* 'clip' evita scroll horizontal sin crear un contenedor de scroll
        (que rompería las secciones sticky) */
     overflow-x: clip;
+    /* Reserva el hueco de la barra de scroll a ambos lados para que el
+       contenido quede centrado respecto a la pantalla física (no desplazado
+       a la izquierda cuando la barra de scroll ocupa layout) */
+    scrollbar-gutter: stable both-edges;
     font-family: var(--font-sans);
   }
 }
