@@ -21,7 +21,7 @@ const altPath = (l) => `${siteUrl}/${l}${currentPath}`;
 // Título y descripción de la página (por defecto, los del inicio)
 const title = pageTitle ?? `${t("hero.title")} - ${t("hero.subtitle")}`;
 const description = pageDescription ?? t("meta.description");
-const ogTitle = pageTitle ?? "Iván Sevilla Gómez | Software Developer";
+const ogTitle = pageTitle ?? "Iván Sevilla Gómez | Backend & Infrastructure";
 
 // Datos estructurados schema.org: le dicen a Google quién eres y que
 // "Iván Sevilla", "Iván Sevilla Gómez" e "ivan321pum" son la misma persona.
@@ -31,7 +31,7 @@ const personSchema = {
 	name: "Iván Sevilla Gómez",
 	alternateName: ["Iván Sevilla", "ivan321pum"],
 	url: "https://ivansevilla.me",
-	jobTitle: "Software Developer",
+	jobTitle: "Software Developer · Backend & Infrastructure",
 	alumniOf: {
 		"@type": "CollegeOrUniversity",
 		name: "Universitat Politècnica de València (UPV)",
@@ -42,7 +42,16 @@ const personSchema = {
 		addressRegion: "Valencia",
 		addressCountry: "ES",
 	},
-	knowsAbout: ["Python", "C", "Linux", "Docker", "Self-hosting"],
+	knowsAbout: [
+		"Site Reliability Engineering",
+		"Backend Development",
+		"Python",
+		"C",
+		"Linux",
+		"Docker",
+		"Networking",
+		"Self-hosting",
+	],
 	sameAs: [
 		"https://github.com/ivan321pum",
 		"https://www.linkedin.com/in/ivan-sevilla-gomez/",

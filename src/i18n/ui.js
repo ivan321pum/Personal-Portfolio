@@ -8,12 +8,13 @@ export const defaultLang = "es";
 export const ui = {
 	es: {
 		// Titulo web
-		"website.title": "Iván Sevilla, estudiante de ingeniería",
+		"website.title": "Iván Sevilla Gómez, sistemas y fiabilidad",
 		"meta.description":
-			"Portafolio personal de Iván Sevilla Gómez (ivan321pum), estudiante de ingeniería informática en la UPV y software developer: Python, C, Linux, Docker y self-hosting.",
+			"Portafolio personal de Iván Sevilla Gómez (ivan321pum), estudiante de ingeniería informática en la UPV rumbo a Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted y Go y Rust como próximos lenguajes.",
 		//Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle": "Estudiante de ingeniería informática en la UPV",
+		"hero.subtitle":
+			"Construyo sistemas que no pueden fallar · Estudiante de Ingeniería Informática en la UPV",
 		"hero.scroll": "DESLIZA",
 		//Nav
 		"nav.start": "Inicio",
@@ -21,15 +22,15 @@ export const ui = {
 		"nav.projects": "Mis proyectos",
 		"nav.contact": "Contacto",
 		//About
-		"about.title1": "Desarrollo y Experimentación",
-		"about.subtitle1": "Lógica de Software e IA",
+		"about.title1": "Sistemas e Infraestructura",
+		"about.subtitle1": "Backend, Plataformas y Fiabilidad",
 		"about.description1":
-			"Resuelvo problemas con Python y C. Mi objetivo ahora es explorar las diferentes áreas del desarrollo de software con las herramientas que ya conozco, expandiendo mi portafolio. No tengo prisa por especializarme; busco entender el sistema completo.",
+			"Mi especialización es construir y operar infraestructura que no puede fallar. Programo a bajo nivel con C y Python, administro servidores Linux y contenedores Docker en mi homelab, y ahora estoy ampliando hacia Go y Rust. Mi objetivo profesional: Site Reliability Engineering y desarrollo de plataformas backend.",
 
 		"about.title2": "Ingeniería y Fundamentos",
 		"about.subtitle2": "Ingeniería Informática en la UPV",
 		"about.description2":
-			"Estudio Informática para forjar una base matemática y física inquebrantable. Me interesa el software que exige capacidad mental: algoritmos complejos y proyectos donde la física y el cálculo sean el motor.",
+			"Estudio la rama de computación de Ingeniería Informática para forjar una base matemática y física inquebrantable. Me interesa el software donde el rendimiento y la corrección importan: algoritmos complejos, redes, sistemas operativos y todo lo que ocurre debajo de la abstracción.",
 
 		"about.title3": "Cultura y Enfoque",
 		"about.subtitle3": "Idiomas y Tiempo Libre",
@@ -60,12 +61,13 @@ export const ui = {
 	},
 	en: {
 		// Website Title
-		"website.title": "Iván Sevilla, Engineering Student",
+		"website.title": "Iván Sevilla Gómez, systems and reliability",
 		"meta.description":
-			"Personal portfolio of Iván Sevilla Gómez (ivan321pum), computer science engineering student at UPV and software developer: Python, C, Linux, Docker and self-hosting.",
+			"Personal portfolio of Iván Sevilla Gómez (ivan321pum), computer science engineering student at UPV heading towards Site Reliability / Platform Engineering: C, Python, Linux, Docker, a self-hosted homelab and Go and Rust as next languages.",
 		// Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle": "Computer Science Engineering Student at UPV",
+		"hero.subtitle":
+			"I build systems that cannot fail · Computer Science Engineering Student at UPV",
 		"hero.scroll": "SCROLL",
 		// Nav
 		"nav.start": "Home",
@@ -73,15 +75,15 @@ export const ui = {
 		"nav.projects": "My projects",
 		"nav.contact": "Contact",
 		// About
-		"about.title1": "Development & Experimentation",
-		"about.subtitle1": "Software Logic & AI",
+		"about.title1": "Systems & Infrastructure",
+		"about.subtitle1": "Backend, Platforms and Reliability",
 		"about.description1":
-			"I solve problems using Python and C. My current goal is to explore different areas of software development with the tools I already know, expanding my portfolio. I am in no rush to specialize; I seek to understand the entire system.",
+			"My specialization is building and operating infrastructure that cannot fail. I program low level with C and Python, I run Linux servers and Docker containers in my homelab, and I am now expanding towards Go and Rust. My professional goal: Site Reliability Engineering and backend platform development.",
 
 		"about.title2": "Engineering & Fundamentals",
 		"about.subtitle2": "Computer Science Engineering at UPV",
 		"about.description2":
-			"I study Computer Science to forge an unbreakable mathematical and physical foundation. I am interested in software that demands mental capacity: complex algorithms and projects where physics and calculus are the engine.",
+			"I am studying the computing branch of Computer Science Engineering to forge an unbreakable mathematical and physical foundation. I am drawn to software where performance and correctness matter: complex algorithms, networks, operating systems and everything that happens below the abstraction.",
 
 		"about.title3": "Culture & Focus",
 		"about.subtitle3": "Languages & Free Time",
@@ -112,12 +114,13 @@ export const ui = {
 	},
 	cat: {
 		// Titul web
-		"website.title": "Iván Sevilla, estudiant d'enginyeria",
+		"website.title": "Iván Sevilla Gómez, sistemes i fiabilitat",
 		"meta.description":
-			"Portafoli personal d'Iván Sevilla Gómez (ivan321pum), estudiant d'enginyeria informàtica a la UPV i software developer: Python, C, Linux, Docker i self-hosting.",
+			"Portafoli personal d'Iván Sevilla Gómez (ivan321pum), estudiant d'enginyeria informàtica a la UPV camí al Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted i Go i Rust com a pròxims llenguatges.",
 		//Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle": "Estudiant d'enginyeria informàtica a la UPV",
+		"hero.subtitle":
+			"Construïsc sistemes que no poden fallar · Estudiant d'Enginyeria Informàtica a la UPV",
 		"hero.scroll": "LLISCA",
 		//Nav
 		"nav.start": "Inici",
@@ -125,15 +128,15 @@ export const ui = {
 		"nav.projects": "Els meus projectes",
 		"nav.contact": "Contacte",
 		//About
-		"about.title1": "Desenvolupament i Experimentació",
-		"about.subtitle1": "Lògica de Software i IA",
+		"about.title1": "Sistemes i Infraestructura",
+		"about.subtitle1": "Backend, Plataformes i Fiabilitat",
 		"about.description1":
-			"Resolc problemes amb Python i C. El meu objectiu ara és explorar les diferents àrees del desenvolupament de software amb les eines que ja conec, expandint el meu portafoli. No tinc pressa per especialitzar-me; busque entendre el sistema complet.",
+			"La meua especialització és construir i operar infraestructura que no pot fallar. Programe a baix nivell amb C i Python, administre servidors Linux i contenidors Docker en el meu homelab, i ara m'estòs ampliant cap a Go i Rust. El meu objectiu professional: Site Reliability Engineering i desenvolupament de plataformes backend.",
 
 		"about.title2": "Enginyeria i Fonaments",
 		"about.subtitle2": "Enginyeria Informàtica a la UPV",
 		"about.description2":
-			"Estudie Informàtica per a forjar una base matemàtica i física infrangible. M'interessa el software que exigeix capacitat mental: algoritmes complexos i projectes on la física i el càlcul siguen el motor.",
+			"Estudie la branca de computació d'Enginyeria Informàtica per a forjar una base matemàtica i física infrangible. M'interessa el software on el rendiment i la correcció importen: algoritmes complexos, xarxes, sistemes operatius i tot el que passa davall de l'abstracció.",
 
 		"about.title3": "Cultura i Enfocament",
 		"about.subtitle3": "Idiomes i Temps Lliure",
@@ -164,12 +167,13 @@ export const ui = {
 	},
 	nl: {
 		// Titulo web
-		"website.title": "Iván Sevilla, ingenieursstudent",
+		"website.title": "Iván Sevilla Gómez, systemen en betrouwbaarheid",
 		"meta.description":
-			"Persoonlijk portfolio van Iván Sevilla Gómez (ivan321pum), informaticastudent aan de UPV en software developer: Python, C, Linux, Docker en self-hosting.",
+			"Persoonlijk portfolio van Iván Sevilla Gómez (ivan321pum), informaticastudent aan de UPV op weg naar Site Reliability / Platform Engineering: C, Python, Linux, Docker, een self-hosted homelab en Go en Rust als volgende talen.",
 		//Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle": "Student informatica aan de UPV",
+		"hero.subtitle":
+			"Ik bouw systemen die niet mogen falen · Informaticastudent aan de UPV",
 		"hero.scroll": "SCROLL",
 		//Nav
 		"nav.start": "Home",
@@ -177,15 +181,15 @@ export const ui = {
 		"nav.projects": "Mijn projecten",
 		"nav.contact": "Contact",
 		//About
-		"about.title1": "Ontwikkeling & Experimentatie",
-		"about.subtitle1": "Softwarelogica & AI",
+		"about.title1": "Systemen & Infrastructuur",
+		"about.subtitle1": "Backend, Platformen en Betrouwbaarheid",
 		"about.description1":
-			"Ik los problemen op met Python en C. Mijn huidige doel is om verschillende gebieden van softwareontwikkeling te verkennen met de tools die ik al ken, om zo mijn portfolio uit te breiden. Ik heb geen haast om me te specialiseren; ik wil het volledige systeem begrijpen.",
+			"Mijn specialisatie is het bouwen en beheren van infrastructuur die niet mag falen. Ik programmeer low level met C en Python, ik beheer Linux-servers en Docker-containers in mijn homelab, en ik breid nu uit naar Go en Rust. Mijn professionele doel: Site Reliability Engineering en backend-platformontwikkeling.",
 
 		"about.title2": "Engineering & Fundamenten",
 		"about.subtitle2": "Informatica aan de UPV",
 		"about.description2":
-			"Ik studeer informatica om een ijzersterke wiskundige en natuurkundige basis te smeden. Ik ben geïnteresseerd in software die mentale capaciteit vereist: complexe algoritmen en projecten waarbij natuurkunde en calculus de motor zijn.",
+			"Ik studeer de computingrichting van informatica om een ijzersterke wiskundige en natuurkundige basis te smeden. Mijn interesses liggen bij software waar prestaties en correctheid tellen: complexe algoritmen, netwerken, besturingssystemen en alles wat onder de abstractie gebeurt.",
 
 		"about.title3": "Cultuur & Focus",
 		"about.subtitle3": "Talen & Vrije tijd",
