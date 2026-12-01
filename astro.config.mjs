@@ -22,7 +22,7 @@ export default defineConfig({
     }
   },
 
-  site: 'https://ivan321pum.github.io',
+  site: 'https://ivansevilla.me',
   base: '/',
 
   vite: {

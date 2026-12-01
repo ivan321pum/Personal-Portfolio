@@ -9,8 +9,10 @@ export const ui = {
 	es: {
 		// Titulo web
 		"website.title": "Iván Sevilla, estudiante de ingeniería",
+		"meta.description":
+			"Portafolio personal de Iván Sevilla Gómez (ivan321pum), estudiante de ingeniería informática en la UPV y software developer: Python, C, Linux, Docker y self-hosting.",
 		//Hero
-		"hero.title": "Iván Sevilla",
+		"hero.title": "Iván Sevilla Gómez",
 		"hero.subtitle": "Estudiante de ingeniería informática en la UPV",
 		"hero.scroll": "DESLIZA",
 		//Nav
@@ -56,8 +58,10 @@ export const ui = {
 	en: {
 		// Website Title
 		"website.title": "Iván Sevilla, Engineering Student",
+		"meta.description":
+			"Personal portfolio of Iván Sevilla Gómez (ivan321pum), computer science engineering student at UPV and software developer: Python, C, Linux, Docker and self-hosting.",
 		// Hero
-		"hero.title": "Iván Sevilla",
+		"hero.title": "Iván Sevilla Gómez",
 		"hero.subtitle": "Computer Science Engineering Student at UPV",
 		"hero.scroll": "SCROLL",
 		// Nav
@@ -103,8 +107,10 @@ export const ui = {
 	cat: {
 		// Titul web
 		"website.title": "Iván Sevilla, estudiant d'enginyeria",
+		"meta.description":
+			"Portafoli personal d'Iván Sevilla Gómez (ivan321pum), estudiant d'enginyeria informàtica a la UPV i software developer: Python, C, Linux, Docker i self-hosting.",
 		//Hero
-		"hero.title": "Iván Sevilla",
+		"hero.title": "Iván Sevilla Gómez",
 		"hero.subtitle": "Estudiant d'enginyeria informàtica a la UPV",
 		"hero.scroll": "LLISCA",
 		//Nav
@@ -150,8 +156,10 @@ export const ui = {
 	nl: {
 		// Titulo web
 		"website.title": "Iván Sevilla, ingenieursstudent",
+		"meta.description":
+			"Persoonlijk portfolio van Iván Sevilla Gómez (ivan321pum), informaticastudent aan de UPV en software developer: Python, C, Linux, Docker en self-hosting.",
 		//Hero
-		"hero.title": "Iván Sevilla",
+		"hero.title": "Iván Sevilla Gómez",
 		"hero.subtitle": "Student informatica aan de UPV",
 		"hero.scroll": "SCROLL",
 		//Nav
