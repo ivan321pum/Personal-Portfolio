@@ -1,7 +1,8 @@
-# Iván Sevilla — Personal Portfolio
+# Iván Sevilla Gómez — Personal Portfolio
 
 This repository contains the source code for my personal portfolio, published
-at [ivansevilla.me](https://ivansevilla.me).
+at [ivansevilla.me](https://ivansevilla.me). GitHub:
+[@ivan321pum](https://github.com/ivan321pum).
 
 The project is a static, multilingual website focused on a fast, accessible,
 responsive experience. It combines Astro's static rendering with React
@@ -21,6 +22,30 @@ components only where client-side interaction or animation is needed.
 - Responsive custom cursor enabled only for suitable desktop pointers.
 - Sitemap generation for search engines.
 - GitHub Pages deployment through GitHub Actions.
+
+## SEO
+
+The site is optimized for name-based searches ("Iván Sevilla Gómez",
+"Iván Sevilla", "ivan321pum"):
+
+- `schema.org` JSON-LD `Person` structured data in `src/layouts/BaseLayout.astro`,
+  with alternate names and `sameAs` links to GitHub and LinkedIn to consolidate
+  identity across services.
+- Per-language `<meta name="description">` from the `meta.description` keys in
+  `src/i18n/ui.js`.
+- Canonical URLs per locale (`/es/`, `/en/`, `/cat/`, `/nl/`) and
+  `hreflang` alternates.
+- Full name ("Iván Sevilla Gómez") in the `<title>`, Open Graph, and Twitter
+  Card tags.
+- Correct `lang` attribute per locale (`ca` for Catalan/Valencian).
+- `rel="me"` on the GitHub and LinkedIn links for identity verification.
+- Sitemap generation through `@astrojs/sitemap`, with `site` set to
+  `https://ivansevilla.me` in `astro.config.mjs` so generated sitemap URLs
+  match the production domain.
+
+After a deploy, submit `sitemap-index.xml` in Google Search Console (in the
+"Add a new sitemap" field, enter only `sitemap-index.xml` — the property URL
+is already prefixed).
 
 ## Technology stack
 

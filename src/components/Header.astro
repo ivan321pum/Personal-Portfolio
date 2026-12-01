@@ -1,7 +1,7 @@
 ---
 import Navigation from "./Navigation.astro";
 import { Image } from "astro:assets";
-import avatarImg from "../../public/assets/images/avatar_ivan.webp";
+import avatarImg from "../../assets/images/avatar_ivan.webp";
 ---
 
 <header class="bg-fondo-secundario w-full text-secundario rounded-b-[20px] shadow-[0_4px_15px_rgba(0,0,0,0.1)] relative z-[100] box-border">
@@ -12,12 +12,14 @@ import avatarImg from "../../public/assets/images/avatar_ivan.webp";
 					src={avatarImg}
 					alt="Foto de Iván"
 					class="w-full h-full object-cover"
+					width={140}
+					height={140}
 					loading="eager"
 				/>
 			</div>
 			<div class="flex flex-col leading-none">
 				<span class="font-black text-2xl tracking-[-0.02em] max-md:text-[1.2rem]">
-					Iván Sevilla
+					Iván Sevilla Gómez
 				</span>
 			</div>
 		</div>

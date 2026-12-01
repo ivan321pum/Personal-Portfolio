@@ -8,6 +8,9 @@ export default function InfoCard({
 }) {
     const containerRef = useRef(null);
     const [isMobile, setIsMobile] = useState(false); // Default a false para que Astro renderice algo
+    // El video no se monta hasta que la tarjeta está cerca del viewport:
+    // evita descargar decenas de MB en la carga inicial de la página.
+    const [shouldLoadVideo, setShouldLoadVideo] = useState(false);
 
     const { scrollYProgress } = useScroll({
         target: containerRef,
@@ -20,6 +23,23 @@ export default function InfoCard({
         window.addEventListener("resize", checkMobile);
         return () => window.removeEventListener("resize", checkMobile);
     }, []);
+
+    useEffect(() => {
+        const el = containerRef.current;
+        if (!el || shouldLoadVideo) return;
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setShouldLoadVideo(true);
+                    observer.disconnect();
+                }
+            },
+            // Empieza a cargar un poco antes de que la sección llegue a pantalla
+            { rootMargin: "600px 0px" }
+        );
+        observer.observe(el);
+        return () => observer.disconnect();
+    }, [shouldLoadVideo]);
 
     // useTransform coge un valor que está en constante cambio (en este caso el scroll en el eje Y)
     // y lo traduce a valores de diseño. El primer parametro en este caso será el scroll en Y, el segundo es
@@ -34,7 +54,7 @@ export default function InfoCard({
     const imgRadius = useTransform(scrollYProgress, [0, 0.4], ["0px", "24px"]);
 
     // --- LÓGICA DE VIDEO (Desktop vs Mobile) ---
-    const imgWidth = useTransform(scrollYProgress, [0, 0.6], ["100vw", isMobile ? "90vw" : "40vw"]);
+    const imgWidth = useTransform(scrollYProgress, [0, 0.6], ["100%", isMobile ? "90%" : "40%"]);
     const imgHeight = useTransform(scrollYProgress, [0, 0.9], ["100vh", isMobile ? "50vh" : "60vh"]);
     const imgTop = useTransform(scrollYProgress, [0, 0.9], ["0%", isMobile ? "5%" : "20%"]);
     const imgLeft = useTransform(scrollYProgress, [0, 0.9], ["0%", isMobile ? "5%" : (direction === 'left' ? "5%" : "55%")]);
@@ -52,7 +72,7 @@ export default function InfoCard({
     return (
         <section
             ref={containerRef}
-            className="relative w-[99vw] left-1/2 ml-[-50vw] overflow-visible"
+            className="relative w-full overflow-visible"
             style={{ height: heightLong, }}>
             <div
                 className="sticky top-0 h-screen overflow-hidden"
@@ -69,10 +89,14 @@ export default function InfoCard({
                         borderRadius: imgRadius,
                     }}
                 >
-                    <video
-                        src={videoSrc}
-                        autoPlay loop muted playsInline
-                        className="pointer-events-none w-full h-full object-cover" />
+                    {shouldLoadVideo ? (
+                        <video
+                            src={videoSrc}
+                            autoPlay loop muted playsInline preload="metadata"
+                            className="pointer-events-none w-full h-full object-cover" />
+                    ) : (
+                        <div className="w-full h-full bg-black/20" />
+                    )}
 
                     <div className="pointer-events-none absolute inset-0"
                         style={{
