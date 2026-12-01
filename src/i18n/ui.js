@@ -43,8 +43,7 @@ export const ui = {
 		//Contact
 		"contact.title": "Contacto",
 		"contact.description":
-			"¿Tienes un
-a idea, una propuesta o simplemente quieres escribirme? Estaré encantado de leerte.",
+			"¿Tienes una idea, una propuesta o simplemente quieres escribirme? Estaré encantado de leerte.",
 		"contact.name": "Nombre",
 		"contact.namePlaceholder": "Tu nombre",
 		"contact.email": "Correo electrónico",
@@ -86,13 +85,12 @@ a idea, una propuesta o simplemente quieres escribirme? Estaré encantado de lee
 
 		"about.title3": "Culture & Focus",
 		"about.subtitle3": "Languages & Free Time",
-		"about.descri
-ption3":
+		"about.description3":
 			"Outside of coding, I have many other ambitions. I am continually improving my English (Cambridge B2 certified) and I'm also interested in learning Dutch. Additionally, I love learning about music and I am currently learning to play instruments like the piano and the guitar. To disconnect, there is nothing like video games and blasting Queen's discography at full volume.",
 		// Projects
 		"projects.title": "My projects",
 		"projects.viewProject": "View project",
-		//Project page
+		// Project page
 		"project.back": "Back to projects",
 		// Contact
 		"contact.title": "Contact",
@@ -130,8 +128,7 @@ ption3":
 		"about.title1": "Desenvolupament i Experimentació",
 		"about.subtitle1": "Lògica de Software i IA",
 		"about.description1":
-			"Resolc problemes amb Python i C. El meu objectiu ara és explorar les diferents àrees del desenvolupament de software amb les eines que ja conec, expandint el meu portafoli. No tinc pressa per especialit
-zar-me; busque entendre el sistema complet.",
+			"Resolc problemes amb Python i C. El meu objectiu ara és explorar les diferents àrees del desenvolupament de software amb les eines que ja conec, expandint el meu portafoli. No tinc pressa per especialitzar-me; busque entendre el sistema complet.",
 
 		"about.title2": "Enginyeria i Fonaments",
 		"about.subtitle2": "Enginyeria Informàtica a la UPV",
@@ -173,8 +170,7 @@ zar-me; busque entendre el sistema complet.",
 		//Hero
 		"hero.title": "Iván Sevilla Gómez",
 		"hero.subtitle": "Student informatica aan de UPV",
-		"he
-ro.scroll": "SCROLL",
+		"hero.scroll": "SCROLL",
 		//Nav
 		"nav.start": "Home",
 		"nav.about": "Over mij",
@@ -213,7 +209,6 @@ ro.scroll": "SCROLL",
 		"contact.submit": "Bericht verzenden",
 		"contact.subject": "Nieuw bericht via mijn portfolio",
 		"contact.privacyConsent": "Ik heb het",
-
 		"contact.privacyLink": "privacybeleid gelezen en accepteer het",
 		//Footer
 		"footer.copyright": "© 2026 Iván Sevilla",
