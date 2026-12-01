@@ -37,6 +37,9 @@ export const ui = {
 			"Fuera del código, tengo muchas otras ambiciones. Domino y sigo perfeccionando mi inglés con el B2 certificado por Cambridge, y también me interesa aprender neerlandés; además, me gusta aprender sobre música y estoy aprendiendo a tocar instrumentos como el piano o la guitarra. Para desconectar, nada como los videojuegos y la discografía de Queen a todo volumen.",
 		//Projects
 		"projects.title": "Mis proyectos",
+		"projects.viewProject": "Ver proyecto",
+		//Project page
+		"project.back": "Volver a proyectos",
 		//Contact
 		"contact.title": "Contacto",
 		"contact.description":
@@ -86,6 +89,9 @@ export const ui = {
 			"Outside of coding, I have many other ambitions. I am continually improving my English (Cambridge B2 certified) and I'm also interested in learning Dutch. Additionally, I love learning about music and I am currently learning to play instruments like the piano and the guitar. To disconnect, there is nothing like video games and blasting Queen's discography at full volume.",
 		// Projects
 		"projects.title": "My projects",
+		"projects.viewProject": "View project",
+		// Project page
+		"project.back": "Back to projects",
 		// Contact
 		"contact.title": "Contact",
 		"contact.description":
@@ -135,6 +141,9 @@ export const ui = {
 			"Fora del codi, tinc moltes altres ambicions. Domine i continue perfeccionant el meu anglés amb el B2 certificat per Cambridge, i també m'interessa aprendre neerlandés; a més a més, m'agrada aprendre sobre música i estic aprenent a tocar instruments com el piano o la guitarra. Per a desconnectar, res com els videojocs i la discografia de Queen a tot volum.",
 		//Projects
 		"projects.title": "Els meus projectes",
+		"projects.viewProject": "Veure projecte",
+		//Project page
+		"project.back": "Tornar als projectes",
 		//Contact
 		"contact.title": "Contacte",
 		"contact.description":
@@ -184,6 +193,9 @@ export const ui = {
 			"Buiten het coderen heb ik nog vele andere ambities. Ik beheers en blijf mijn Engels perfectioneren (Cambridge B2-gecertificeerd), en ik ben ook bezig met het leren van de Nederlandse taal. Daarnaast leer ik graag over muziek en leer ik momenteel instrumenten bespelen, zoals de piano en de gitaar. Om te ontspannen gaat er niets boven videogames en de discografie van Queen op vol volume.",
 		//Projects
 		"projects.title": "Mijn projecten",
+		"projects.viewProject": "Project bekijken",
+		//Project page
+		"project.back": "Terug naar projecten",
 		//Contact
 		"contact.title": "Contact",
 		"contact.description":
