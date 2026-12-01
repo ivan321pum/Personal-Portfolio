@@ -13,8 +13,7 @@ export const ui = {
 			"Portafolio personal de Iván Sevilla Gómez (ivan321pum), estudiante de ingeniería informática en la UPV rumbo a Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted y Go y Rust como próximos lenguajes.",
 		//Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle":
-			"Construyo sistemas que no pueden fallar · Estudiante de Ingeniería Informática en la UPV",
+		"hero.subtitle": "Backend e infraestructura · Estudiante de Ingeniería Informática en la UPV",
 		"hero.scroll": "DESLIZA",
 		//Nav
 		"nav.start": "Inicio",
@@ -30,7 +29,7 @@ export const ui = {
 		"about.title2": "Ingeniería y Fundamentos",
 		"about.subtitle2": "Ingeniería Informática en la UPV",
 		"about.description2":
-			"Estudio la rama de computación de Ingeniería Informática para forjar una base matemática y física inquebrantable. Me interesa el software donde el rendimiento y la corrección importan: algoritmos complejos, redes, sistemas operativos y todo lo que ocurre debajo de la abstracción.",
+			"Estoy en primero de Ingeniería Informática en la UPV y mi intención es especializarme en la rama de computación, forjando una base sólida de matemáticas y física. Me interesa el software donde el rendimiento y la corrección importan: algoritmos complejos, redes, sistemas operativos y todo lo que ocurre debajo de la abstracción.",
 
 		"about.title3": "Cultura y Enfoque",
 		"about.subtitle3": "Idiomas y Tiempo Libre",
@@ -66,8 +65,7 @@ export const ui = {
 			"Personal portfolio of Iván Sevilla Gómez (ivan321pum), computer science engineering student at UPV heading towards Site Reliability / Platform Engineering: C, Python, Linux, Docker, a self-hosted homelab and Go and Rust as next languages.",
 		// Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle":
-			"I build systems that cannot fail · Computer Science Engineering Student at UPV",
+		"hero.subtitle": "Backend & infrastructure · Computer Science Engineering student at UPV",
 		"hero.scroll": "SCROLL",
 		// Nav
 		"nav.start": "Home",
@@ -83,7 +81,7 @@ export const ui = {
 		"about.title2": "Engineering & Fundamentals",
 		"about.subtitle2": "Computer Science Engineering at UPV",
 		"about.description2":
-			"I am studying the computing branch of Computer Science Engineering to forge an unbreakable mathematical and physical foundation. I am drawn to software where performance and correctness matter: complex algorithms, networks, operating systems and everything that happens below the abstraction.",
+			"I am in my first year of Computer Science Engineering at UPV and I intend to specialize in the computing branch, building a solid foundation in mathematics and physics. I am drawn to software where performance and correctness matter: complex algorithms, networks, operating systems and everything that happens below the abstraction.",
 
 		"about.title3": "Culture & Focus",
 		"about.subtitle3": "Languages & Free Time",
@@ -119,8 +117,7 @@ export const ui = {
 			"Portafoli personal d'Iván Sevilla Gómez (ivan321pum), estudiant d'enginyeria informàtica a la UPV camí al Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted i Go i Rust com a pròxims llenguatges.",
 		//Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle":
-			"Construïsc sistemes que no poden fallar · Estudiant d'Enginyeria Informàtica a la UPV",
+		"hero.subtitle": "Backend i infraestructura · Estudiant d'Enginyeria Informàtica a la UPV",
 		"hero.scroll": "LLISCA",
 		//Nav
 		"nav.start": "Inici",
@@ -136,7 +133,7 @@ export const ui = {
 		"about.title2": "Enginyeria i Fonaments",
 		"about.subtitle2": "Enginyeria Informàtica a la UPV",
 		"about.description2":
-			"Estudie la branca de computació d'Enginyeria Informàtica per a forjar una base matemàtica i física infrangible. M'interessa el software on el rendiment i la correcció importen: algoritmes complexos, xarxes, sistemes operatius i tot el que passa davall de l'abstracció.",
+			"Estic en primer d'Enginyeria Informàtica a la UPV i la meua intenció és especialitzar-me en la branca de computació, forjant una base sòlida de matemàtiques i física. M'interessa el software on el rendiment i la correcció importen: algoritmes complexos, xarxes, sistemes operatius i tot el que passa davall de l'abstracció.",
 
 		"about.title3": "Cultura i Enfocament",
 		"about.subtitle3": "Idiomes i Temps Lliure",
@@ -172,8 +169,7 @@ export const ui = {
 			"Persoonlijk portfolio van Iván Sevilla Gómez (ivan321pum), informaticastudent aan de UPV op weg naar Site Reliability / Platform Engineering: C, Python, Linux, Docker, een self-hosted homelab en Go en Rust als volgende talen.",
 		//Hero
 		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle":
-			"Ik bouw systemen die niet mogen falen · Informaticastudent aan de UPV",
+		"hero.subtitle": "Backend & infrastructuur · Informaticastudent aan de UPV",
 		"hero.scroll": "SCROLL",
 		//Nav
 		"nav.start": "Home",
@@ -189,7 +185,7 @@ export const ui = {
 		"about.title2": "Engineering & Fundamenten",
 		"about.subtitle2": "Informatica aan de UPV",
 		"about.description2":
-			"Ik studeer de computingrichting van informatica om een ijzersterke wiskundige en natuurkundige basis te smeden. Mijn interesses liggen bij software waar prestaties en correctheid tellen: complexe algoritmen, netwerken, besturingssystemen en alles wat onder de abstractie gebeurt.",
+			"Ik zit in mijn eerste jaar informatica aan de UPV en ik ben van plan om me te specialiseren in de computingrichting, met een stevige basis in wiskunde en natuurkunde. Mijn interesses liggen bij software waar prestaties en correctheid tellen: complexe algoritmen, netwerken, besturingssystemen en alles wat onder de abstractie gebeurt.",
 
 		"about.title3": "Cultuur & Focus",
 		"about.subtitle3": "Talen & Vrije tijd",
