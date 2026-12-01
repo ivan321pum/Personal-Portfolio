@@ -18,53 +18,52 @@ const projects = (await getCollection("projects")).sort(
 
 <div class="container mx-auto pb-5 grid grid-cols-3 justify-items-center gap-8 px-4 max-lg:grid-cols-2 max-md:grid-cols-1">
 	{projects.map(({ data: project }) => (
-		<BlueprintCard
-			client:visible
-			accentColor={`var(--color-${project.accent})`}
-			className="h-full w-full max-w-[420px] pointer-events-none select-none rounded-3xl"
+		<a
+			href={`/${lang === "cat" ? "cat" : lang}/projects/${project.id}/`}
+			class="block h-full w-full max-w-[420px] rounded-3xl transition-transform duration-300 hover:scale-[1.02]"
+			aria-label={project.translations[lang].title}
 		>
-			<div class="flex h-full min-h-[240px] flex-col gap-5 text-texto">
-				<img
-					src={project.image}
-					alt={project.translations[lang].title}
-					loading="lazy"
-					class="h-44 w-full rounded-2xl object-cover"
-				/>
+			<BlueprintCard
+				client:visible
+				accentColor={`var(--color-${project.accent})`}
+				className="h-full w-full pointer-events-none select-none rounded-3xl"
+			>
+				<div class="flex h-full min-h-[240px] flex-col gap-5 text-texto">
+					<img
+						src={project.image}
+						alt={project.translations[lang].title}
+						loading="lazy"
+						class="h-44 w-full rounded-2xl object-cover"
+					/>
 
-				<div>
-					<p class="mb-3 text-sm font-semibold uppercase tracking-[0.28em] text-secundario/80">
-						{project.tags[0]}
-					</p>
-					<h3 class="text-2xl font-black uppercase tracking-[-0.04em] text-primario">
-						{project.translations[lang].title}
-					</h3>
-				</div>
-
-				<p class="max-w-[32ch] text-base leading-[1.7] text-texto/90">
-					{project.translations[lang].description}
-				</p>
-
-				<div class="mt-auto flex min-h-10 flex-wrap items-end justify-between gap-3">
-					<div class="flex flex-wrap gap-2">
-						{project.tags.map((tag) => (
-							<span class="rounded-full border border-secundario/30 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secundario">
-								{tag}
-							</span>
-						))}
+					<div>
+						<p class="mb-3 text-sm font-semibold uppercase tracking-[0.28em] text-secundario/80">
+							{project.tags[0]}
+						</p>
+						<h3 class="text-2xl font-black uppercase tracking-[-0.04em] text-primario">
+							{project.translations[lang].title}
+						</h3>
 					</div>
 
-					{project.showGithub && (
-						<a
-							href={project.github}
-							target="_blank"
-							rel="noopener noreferrer"
-							class="pointer-events-auto inline-flex w-fit rounded-full bg-secundario px-4 py-2 text-sm font-bold text-fondo transition-colors hover:bg-primario"
-						>
-							GitHub
-						</a>
-					)}
+					<p class="max-w-[32ch] text-base leading-[1.7] text-texto/90">
+						{project.translations[lang].description}
+					</p>
+
+					<div class="mt-auto flex min-h-10 flex-wrap items-end justify-between gap-3">
+						<div class="flex flex-wrap gap-2">
+							{project.tags.map((tag) => (
+								<span class="rounded-full border border-secundario/30 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secundario">
+									{tag}
+								</span>
+							))}
+						</div>
+
+						<span class="inline-flex w-fit rounded-full bg-secundario px-4 py-2 text-sm font-bold text-fondo">
+							{t("projects.viewProject")} →
+						</span>
+					</div>
 				</div>
-			</div>
-		</BlueprintCard>
+			</BlueprintCard>
+		</a>
 	))}
 </div>
