@@ -10,8 +10,18 @@ import "../styles/global.css";
 
 const lang = Astro.currentLocale || "es";
 const t = useTranslations(lang);
-const langPath = lang === "cat" ? "cat" : lang;
-const canonical = `https://ivansevilla.me/${langPath}/`;
+const { pageTitle, pageDescription } = Astro.props;
+
+// Ruta actual sin el prefijo de idioma, para construir hreflang y canonical
+const siteUrl = "https://ivansevilla.me";
+const currentPath = Astro.url.pathname.replace(/^\/(?:es|en|cat|nl)/, "") || "/";
+const canonical = `${siteUrl}${Astro.url.pathname}`;
+const altPath = (l) => `${siteUrl}/${l}${currentPath}`;
+
+// Título y descripción de la página (por defecto, los del inicio)
+const title = pageTitle ?? `${t("hero.title")} - ${t("hero.subtitle")}`;
+const description = pageDescription ?? t("meta.description");
+const ogTitle = pageTitle ?? "Iván Sevilla Gómez | Software Developer";
 
 // Datos estructurados schema.org: le dicen a Google quién eres y que
 // "Iván Sevilla", "Iván Sevilla Gómez" e "ivan321pum" son la misma persona.
@@ -43,8 +53,8 @@ const personSchema = {
 <!-- Esto es el layout, sirve como una plantilla que se mantendrá en toda la web sin tener que repetir el head y body -->
 <html lang={lang === "cat" ? "ca" : lang}>
 	<head>
-		<!-- SEO: descripción por idioma -->
-		<meta name="description" content={t("meta.description")} />
+		<!-- SEO: título y descripción por página -->
+		<meta name="description" content={description} />
 		<link rel="canonical" href={canonical} />
 
 		<!-- Datos estructurados (schema.org) -->
@@ -53,14 +63,8 @@ const personSchema = {
 		<!-- Open Graph (WhatsApp, LinkedIn, Discord) -->
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content={canonical} />
-		<meta
-			property="og:title"
-			content="Iván Sevilla Gómez | Software Developer"
-		/>
-		<meta
-			property="og:description"
-			content={t("meta.description")}
-		/>
+		<meta property="og:title" content={ogTitle} />
+		<meta property="og:description" content={description} />
 		<meta
 			property="og:image"
 			content="https://ivansevilla.me/images/og-image.webp"
@@ -68,34 +72,20 @@ const personSchema = {
 
 		<!-- Twitter Cards (X) -->
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:url" content="https://ivansevilla.me/" />
-		<meta
-			name="twitter:title"
-			content="Iván Sevilla Gómez | Software Developer"
-		/>
-		<meta
-			name="twitter:description"
-			content={t("meta.description")}
-		/>
+		<meta name="twitter:url" content={canonical} />
+		<meta name="twitter:title" content={ogTitle} />
+		<meta name="twitter:description" content={description} />
 		<meta
 			name="twitter:image"
 			content="https://ivansevilla.me/images/og-image.webp"
 		/>
-		<title>{t("hero.title")} - {t("hero.subtitle")}</title>
+		<title>{title}</title>
 		<meta charset="utf-8" />
-		<link rel="alternate" hreflang="es" href="https://ivansevilla.me/es/" />
-		<link rel="alternate" hreflang="en" href="https://ivansevilla.me/en/" />
-		<link
-			rel="alternate"
-			hreflang="ca"
-			href="https://ivansevilla.me/cat/"
-		/>
-		<link rel="alternate" hreflang="nl" href="https://ivansevilla.me/nl/" />
-		<link
-			rel="alternate"
-			hreflang="x-default"
-			href="https://ivansevilla.me/en/"
-		/>
+		<link rel="alternate" hreflang="es" href={altPath("es")} />
+		<link rel="alternate" hreflang="en" href={altPath("en")} />
+		<link rel="alternate" hreflang="ca" href={altPath("cat")} />
+		<link rel="alternate" hreflang="nl" href={altPath("nl")} />
+		<link rel="alternate" hreflang="x-default" href={altPath("en")} />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link
 			rel="icon"
