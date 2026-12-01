@@ -8,7 +8,7 @@ export const defaultLang = "es";
 export const ui = {
 	es: {
 		// Titulo web
-		"website.title": "Iván Sevilla Gómez, sistemas y fiabilidad",
+		"website.title": "Iván Sevilla Gómez | Backend e Infraestructura",
 		"meta.description":
 			"Portafolio personal de Iván Sevilla Gómez (ivan321pum), estudiante de ingeniería informática en la UPV rumbo a Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted y Go y Rust como próximos lenguajes.",
 		//Hero
@@ -61,7 +61,7 @@ export const ui = {
 	},
 	en: {
 		// Website Title
-		"website.title": "Iván Sevilla Gómez, systems and reliability",
+		"website.title": "Iván Sevilla Gómez | Backend & Infrastructure",
 		"meta.description":
 			"Personal portfolio of Iván Sevilla Gómez (ivan321pum), computer science engineering student at UPV heading towards Site Reliability / Platform Engineering: C, Python, Linux, Docker, a self-hosted homelab and Go and Rust as next languages.",
 		// Hero
@@ -114,7 +114,7 @@ export const ui = {
 	},
 	cat: {
 		// Titul web
-		"website.title": "Iván Sevilla Gómez, sistemes i fiabilitat",
+		"website.title": "Iván Sevilla Gómez | Backend i Infraestructura",
 		"meta.description":
 			"Portafoli personal d'Iván Sevilla Gómez (ivan321pum), estudiant d'enginyeria informàtica a la UPV camí al Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted i Go i Rust com a pròxims llenguatges.",
 		//Hero
@@ -167,7 +167,7 @@ export const ui = {
 	},
 	nl: {
 		// Titulo web
-		"website.title": "Iván Sevilla Gómez, systemen en betrouwbaarheid",
+		"website.title": "Iván Sevilla Gómez | Backend & Infrastructuur",
 		"meta.description":
 			"Persoonlijk portfolio van Iván Sevilla Gómez (ivan321pum), informaticastudent aan de UPV op weg naar Site Reliability / Platform Engineering: C, Python, Linux, Docker, een self-hosted homelab en Go en Rust als volgende talen.",
 		//Hero

@@ -18,8 +18,8 @@ const currentPath = Astro.url.pathname.replace(/^\/(?:es|en|cat|nl)/, "") || "/"
 const canonical = `${siteUrl}${Astro.url.pathname}`;
 const altPath = (l) => `${siteUrl}/${l}${currentPath}`;
 
-// Título y descripción de la página (por defecto, los del inicio)
-const title = pageTitle ?? `${t("hero.title")} - ${t("hero.subtitle")}`;
+// Título de la página (proyectos pasan pageTitle; en portada, el título corto)
+const title = pageTitle ?? t("website.title");
 const description = pageDescription ?? t("meta.description");
 const ogTitle = pageTitle ?? "Iván Sevilla Gómez | Backend & Infrastructure";
 
