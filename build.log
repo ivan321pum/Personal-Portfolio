@@ -1,0 +1,49 @@
+
+> portafolio-personal@1.0.0 build
+> astro build
+
+[2m09:00:20[22m [34m[content][39m Syncing content
+[2m09:00:20[22m [34m[content][39m Synced content
+[2m09:00:20[22m [34m[types][39m Generated [2m551ms[22m
+[2m09:00:20[22m [34m[build][39m output: [34m"static"[39m
+[2m09:00:20[22m [34m[build][39m mode: [34m"static"[39m
+[2m09:00:20[22m [34m[build][39m directory: [34m/home/runner/work/Personal-Portfolio/Personal-Portfolio/dist/[39m
+[2m09:00:20[22m [34m[build][39m Collecting build info...
+[2m09:00:20[22m [34m[build][39m [32m✓ Completed in 579ms.[39m
+[2m09:00:20[22m [34m[build][39m Building static entrypoints...
+[2m09:00:21[22m [34m[vite][39m [32m✓ built in 300ms[39m
+[2m09:00:21[22m [34m[vite][39m [32m✓ built in 213ms[39m
+[2m09:00:21[22m [34m[build][39m Rearranging server assets...
+
+[42m[30m generating static routes [39m[49m
+[2m09:00:21[22m   [34m├─[39m [2m/cat/privacy/index.html[22m [2m(+21ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/cat/index.html[22m [2m(+179ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/en/privacy/index.html[22m [2m(+7ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/en/index.html[22m [2m(+8ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/es/privacy/index.html[22m [2m(+5ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/es/index.html[22m [2m(+7ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/nl/privacy/index.html[22m [2m(+5ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/nl/index.html[22m [2m(+7ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/es/projects/homelab-server/index.html[22m [2m(+4ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/es/projects/piscina-42/index.html[22m [2m(+3ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/es/projects/portfolio-personal/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/en/projects/homelab-server/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/en/projects/piscina-42/index.html[22m [2m(+3ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/en/projects/portfolio-personal/index.html[22m [2m(+7ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/cat/projects/homelab-server/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/cat/projects/piscina-42/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/cat/projects/portfolio-personal/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/nl/projects/homelab-server/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/nl/projects/piscina-42/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/nl/projects/portfolio-personal/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m   [34m├─[39m [2m/index.html[22m [2m(+2ms)[22m 
+[2m09:00:21[22m [32m✓ Completed in 519ms.
+[39m
+[42m[30m generating optimized images [39m[49m
+[2m09:00:22[22m   [32m▶[39m /_astro/avatar_ivan.CnoX_SGg_2rzeSd.webp [2m(before: 33kB, after: 1kB)[22m [2m(+36ms)[22m [2m(1/1)[22m
+[2m09:00:22[22m [32m✓ Completed in 36ms.
+[39m
+[2m09:00:22[22m [34m[build][39m [32m✓ Completed in 1.10s.[39m
+[2m09:00:22[22m [34m[@astrojs/sitemap][39m `sitemap-index.xml` created at `dist`
+[2m09:00:22[22m [34m[build][39m 21 page(s) built in [1m1.68s[22m
+[2m09:00:22[22m [34m[build][39m [1mComplete![22m
