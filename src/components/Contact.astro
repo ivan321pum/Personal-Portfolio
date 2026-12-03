@@ -1,5 +1,5 @@
 ---
-import SectionTitle from "./react/SectionTitle";
+import SectionTitle from "./SectionTitle.astro";
 import { useTranslations } from "../i18n/ui.js";
 
 const lang = Astro.currentLocale || "es";
@@ -10,7 +10,6 @@ const t = useTranslations(lang);
 	<div class="mx-auto max-w-3xl">
 		<div class="mb-10 text-center md:mb-14">
 			<SectionTitle
-				client:visible
 				text={t("contact.title")}
 				className="font-black uppercase tracking-[0.18em] text-[clamp(1.8rem,4vw,3.4rem)] text-primario max-md:text-[clamp(1.5rem,7vw,2.4rem)]"
 			/>

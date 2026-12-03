@@ -1,19 +1,56 @@
 ---
-import ProjectCardView from "./react/ProjectCard";
 import { useTranslations } from "../i18n/ui.js";
 
-const { project, lang, index } = Astro.props as {
+const { project, lang, index = 0 } = Astro.props as {
 	project: any;
 	lang: "es" | "en" | "cat" | "nl";
 	index?: number;
 };
 const t = useTranslations(lang);
+const langPath = lang === "cat" ? "cat" : lang;
 ---
 
-<ProjectCardView
-	client:visible
-	project={project}
-	lang={lang}
-	index={index}
-	viewProject={t("projects.viewProject")}
-/>
+<a
+	href={`/${langPath}/projects/${project.id}/`}
+	class="reveal group flex h-full w-full flex-col overflow-hidden rounded-3xl border border-secundario/15 bg-fondo shadow-lg transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl"
+	style={`transition-delay:${index * 100}ms`}
+	aria-label={project.translations[lang].title}
+>
+	<div class="overflow-hidden">
+		<img
+			src={project.image}
+			alt={project.translations[lang].title}
+			loading="lazy"
+			class="aspect-video w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+		/>
+	</div>
+
+	<div class="flex flex-1 flex-col gap-4 p-6">
+		<div>
+			<p class="mb-2 text-xs font-semibold uppercase tracking-[0.28em] text-secundario/80">
+				{project.tags[0]}
+			</p>
+			<h3 class="text-2xl font-black uppercase leading-none tracking-[-0.04em] text-primario">
+				{project.translations[lang].title}
+			</h3>
+		</div>
+
+		<p class="text-base leading-[1.7] text-texto/90">
+			{project.translations[lang].description}
+		</p>
+
+		<div class="mt-auto flex flex-wrap items-center justify-between gap-3 pt-2">
+			<div class="flex flex-wrap gap-2">
+				{project.tags.map((tag) => (
+					<span class="rounded-full border border-secundario/25 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secundario">
+						{tag}
+					</span>
+				))}
+			</div>
+
+			<span class="inline-flex w-fit rounded-full bg-secundario px-4 py-2 text-xs font-bold uppercase tracking-[0.12em] text-fondo transition-colors group-hover:bg-primario">
+				{t("projects.viewProject")} →
+			</span>
+		</div>
+	</div>
+</a>

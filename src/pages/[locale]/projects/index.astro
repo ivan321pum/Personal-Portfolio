@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import ProjectCard from "../../../components/ProjectCard.astro";
-import SectionTitle from "../../../components/react/SectionTitle";
+import SectionTitle from "../../../components/SectionTitle.astro";
 import { getCollection } from "astro:content";
 import { useTranslations } from "../../../i18n/ui.js";
 
@@ -32,7 +32,6 @@ const projects = (await getCollection("projects")).sort(
 			</a>
 
 			<SectionTitle
-				client:visible
 				as="h1"
 				text={t("projects.title")}
 				className="mt-6 text-center font-black uppercase tracking-[0.18em] text-[clamp(1.8rem,4vw,3.4rem)] text-secundario max-md:text-[clamp(1.5rem,7vw,2.4rem)]"

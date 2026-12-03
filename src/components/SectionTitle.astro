@@ -1,0 +1,21 @@
+---
+const { text, as: Tag = "h2", className = "" } = Astro.props as {
+	text: string;
+	as?: "h1" | "h2";
+	className?: string;
+};
+const words = text.split(" ");
+---
+
+<Tag class={`reveal-words ${className}`} aria-label={text}>
+	{
+		words.map((w, i) => (
+			<span class="word-mask">
+				<span class="word" style={`transition-delay:${i * 70}ms`}>
+					{w}
+					{i < words.length - 1 ? "\u00A0" : ""}
+				</span>
+			</span>
+		))
+	}
+</Tag>

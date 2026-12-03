@@ -1,6 +1,6 @@
 ---
 import ProjectCard from "./ProjectCard.astro";
-import SectionTitle from "./react/SectionTitle";
+import SectionTitle from "./SectionTitle.astro";
 import { useTranslations } from "../i18n/ui.js";
 import { getCollection } from "astro:content";
 
@@ -15,7 +15,6 @@ const projects = (await getCollection("projects"))
 <div class="flex min-h-screen flex-col justify-center bg-fondo-secundario py-16">
 	<div class="mb-10 flex flex-col items-center gap-6 px-4 text-center">
 		<SectionTitle
-			client:visible
 			text={t("projects.title")}
 			className="font-black uppercase tracking-[0.18em] text-[clamp(1.8rem,4vw,3.4rem)] text-secundario max-md:text-[clamp(1.5rem,7vw,2.4rem)]"
 		/>
