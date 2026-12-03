@@ -87,7 +87,7 @@ export default function InfoCard({
                     <div className="w-full max-w-md overflow-hidden rounded-2xl shadow-2xl">
                         <video
                             src={videoSrc}
-                            autoPlay loop muted playsInline preload="metadata"
+                            loop muted playsInline preload="metadata"
                             className="aspect-video w-full object-cover" />
                     </div>
                     <div className="max-w-xl text-center">
