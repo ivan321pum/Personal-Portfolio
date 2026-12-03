@@ -8,6 +8,9 @@ export default function InfoCard({
 }) {
     const containerRef = useRef(null);
     const [isMobile, setIsMobile] = useState(false); // Default a false para que Astro renderice algo
+    const [mounted, setMounted] = useState(false);
+
+    useEffect(() => setMounted(true), []);
     // El video no se monta hasta que la tarjeta está cerca del viewport:
     // evita descargar decenas de MB en la carga inicial de la página.
     const [shouldLoadVideo, setShouldLoadVideo] = useState(false);
@@ -62,6 +65,34 @@ export default function InfoCard({
     // --- LÓGICA DE TEXTO (Aparece después) ---
     const textOpacity = useTransform(scrollYProgress, [0.4, 0.6], [0, 1]);
     const textY = useTransform(scrollYProgress, [0.4, 0.6], [30, 0]);
+
+    // Sin JS (SSR) o en móvil: versión estática y visible, sin depender de la hidratación
+    if (!mounted || isMobile) {
+        return (
+            <section className="relative w-full" style={{ backgroundColor: bkcgroundColor }}>
+                <div className="flex flex-col items-center gap-8 px-6 py-16">
+                    <div className="w-full max-w-md overflow-hidden rounded-2xl shadow-2xl">
+                        <video
+                            src={videoSrc}
+                            autoPlay loop muted playsInline preload="none" loading="lazy"
+                            className="aspect-video w-full object-cover" />
+                    </div>
+                    <div className="max-w-xl text-center">
+                        <h3 className="font-black uppercase leading-none tracking-tight m-0"
+                            style={{ fontSize: 'clamp(1.5rem, 6vw, 2.5rem)', color: titleColor }}>
+                            {title}
+                        </h3>
+                        <p className="italic mt-2 mb-4" style={{ fontSize: '1.1rem', color: subtitleColor }}>
+                            {subtitle}
+                        </p>
+                        <p className="leading-[1.7] m-0" style={{ color: 'var(--color-texto)' }}>
+                            {description}
+                        </p>
+                    </div>
+                </div>
+            </section>
+        );
+    }
 
     // Posición horizontal del texto
     const textLeft = isMobile ? "5%" : (direction === 'left' ? "50%" : "5%");
