@@ -43,11 +43,7 @@ const schema = {
 	pageDescription={tr.description}
 >
 	<section class="mx-auto max-w-3xl px-4 py-10 pb-16">
-		<script
-			type="application/ld+json"
-			set:html={JSON.stringify(schema)}
-		/>
-
+		<script type="application/ld+json" set:html={JSON.stringify(schema)} />
 		<a
 			href={`/${langPath}/#projects`}
 			class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-secundario underline-offset-4 transition-colors hover:text-primario"
@@ -55,15 +51,12 @@ const schema = {
 			← {t("project.back")}
 		</a>
 
+		<h1 class="mt-3 font-black uppercase tracking-[-0.03em] text-primario max-md:text-[clamp(2rem,7vw,3rem)] md:text-[clamp(2.5rem,4vw,3.8rem)]">
+			{tr.title}
+		</h1>
 		<p class="mt-8 text-sm font-semibold uppercase tracking-[0.28em] text-secundario/80">
 			{project.data.tags[0]}
 		</p>
-		<h1
-			class="mt-3 font-black uppercase tracking-[-0.03em] text-primario max-md:text-[clamp(2rem,7vw,3rem)] md:text-[clamp(2.5rem,4vw,3.8rem)]"
-		>
-			{tr.title}
-		</h1>
-
 		<img
 			src={project.data.image}
 			alt={tr.title}
@@ -82,9 +75,7 @@ const schema = {
 
 		<div class="mt-8 flex flex-wrap gap-2">
 			{project.data.tags.map((tag) => (
-				<span
-					class="rounded-full border border-secundario/30 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secundario"
-				>
+				<span class="rounded-full border border-secundario/30 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-secundario">
 					{tag}
 				</span>
 			))}
