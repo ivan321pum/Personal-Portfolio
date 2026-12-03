@@ -1,0 +1,31 @@
+---
+import { shortlinks } from "../data/shortlinks";
+
+export async function getStaticPaths() {
+	return Object.entries(shortlinks).map(([slug, url]) => ({
+		params: { slug },
+		props: { url },
+	}));
+}
+
+const { slug } = Astro.params;
+const { url } = Astro.props;
+---
+
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="robots" content="noindex" />
+		<link rel="canonical" href={url} />
+		<meta http-equiv="refresh" content={`0; url=${url}`} />
+		<title>ivansevilla.me/{slug} → {url}</title>
+		<script is:inline define:vars={{ url }}>
+			location.replace(url);
+		</script>
+	</head>
+	<body style="font-family: sans-serif; display: grid; place-items: center; height: 100vh; margin: 0;">
+		<p>
+			Redirigiendo a <a href={url}>{url}</a>…
+		</p>
+	</body>
+</html>
