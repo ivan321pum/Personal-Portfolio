@@ -66,15 +66,28 @@ export default function InfoCard({
     const textOpacity = useTransform(scrollYProgress, [0.4, 0.6], [0, 1]);
     const textY = useTransform(scrollYProgress, [0.4, 0.6], [30, 0]);
 
-    // Sin JS (SSR) o en móvil: versión estática y visible, sin depender de la hidratación
-    if (!mounted || isMobile) {
-        return (
-            <section className="relative w-full" style={{ backgroundColor: bkcgroundColor }}>
-                <div className="flex flex-col items-center gap-8 px-6 py-16">
+    // Posición horizontal del texto
+    const textLeft = isMobile ? "5%" : (direction === 'left' ? "50%" : "5%");
+    // Posición vertical: En móvil lo bajamos para que empiece debajo del video (50vh + 5% top + margen)
+    const textTop = isMobile ? "60%" : "25%";
+
+    // Sin JS (SSR) o en móvil: contenido estático y visible, sin depender de la hidratación.
+    // El section y su ref existen siempre para que el observer del vídeo y useScroll funcionen.
+    const showStatic = !mounted || isMobile;
+
+    return (
+        <section
+            ref={containerRef}
+            className="relative w-full overflow-visible"
+            style={showStatic ? undefined : { height: heightLong, }}>
+            {showStatic ? (
+                <div
+                    className="flex flex-col items-center gap-8 px-6 py-16"
+                    style={{ backgroundColor: bkcgroundColor }}>
                     <div className="w-full max-w-md overflow-hidden rounded-2xl shadow-2xl">
                         <video
                             src={videoSrc}
-                            autoPlay loop muted playsInline preload="none" loading="lazy"
+                            autoPlay loop muted playsInline preload="metadata"
                             className="aspect-video w-full object-cover" />
                     </div>
                     <div className="max-w-xl text-center">
@@ -90,21 +103,7 @@ export default function InfoCard({
                         </p>
                     </div>
                 </div>
-            </section>
-        );
-    }
-
-    // Posición horizontal del texto
-    const textLeft = isMobile ? "5%" : (direction === 'left' ? "50%" : "5%");
-    // Posición vertical: En móvil lo bajamos para que empiece debajo del video (50vh + 5% top + margen)
-    const textTop = isMobile ? "60%" : "25%";
-
-
-    return (
-        <section
-            ref={containerRef}
-            className="relative w-full overflow-visible"
-            style={{ height: heightLong, }}>
+            ) : (
             <div
                 className="sticky top-0 h-screen overflow-hidden"
                 style={{ backgroundColor: bkcgroundColor }}>
@@ -173,6 +172,7 @@ export default function InfoCard({
                 </motion.div>
 
             </div>
+            )}
         </section>
     );
 }
