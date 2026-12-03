@@ -1,0 +1,19 @@
+---
+import ProjectCardView from "./react/ProjectCard";
+import { useTranslations } from "../i18n/ui.js";
+
+const { project, lang, index } = Astro.props as {
+	project: any;
+	lang: "es" | "en" | "cat" | "nl";
+	index?: number;
+};
+const t = useTranslations(lang);
+---
+
+<ProjectCardView
+	client:visible
+	project={project}
+	lang={lang}
+	index={index}
+	viewProject={t("projects.viewProject")}
+/>

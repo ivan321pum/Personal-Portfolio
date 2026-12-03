@@ -1,16 +1,19 @@
 ---
+import SectionTitle from "./react/SectionTitle";
 import { useTranslations } from "../i18n/ui.js";
 
 const lang = Astro.currentLocale || "es";
 const t = useTranslations(lang);
 ---
 
-<section class="bg-fondo-secundario px-4 py-16 md:py-24">
+<section class="flex min-h-screen flex-col justify-center bg-fondo-secundario px-4 py-16">
 	<div class="mx-auto max-w-3xl">
 		<div class="mb-10 text-center md:mb-14">
-			<h2 class="relative inline-flex items-center gap-4 font-black uppercase tracking-[0.18em] text-[clamp(1.8rem,4vw,3.4rem)] text-primario max-md:gap-3 max-md:text-[clamp(1.5rem,7vw,2.4rem)]">
-				{t("contact.title")}
-			</h2>
+			<SectionTitle
+				client:visible
+				text={t("contact.title")}
+				className="font-black uppercase tracking-[0.18em] text-[clamp(1.8rem,4vw,3.4rem)] text-primario max-md:text-[clamp(1.5rem,7vw,2.4rem)]"
+			/>
 			<p class="mx-auto mt-4 max-w-xl text-base leading-7 text-secundario md:text-lg">
 				{t("contact.description")}
 			</p>

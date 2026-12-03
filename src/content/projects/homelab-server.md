@@ -1,6 +1,6 @@
 ---
 id: homelab-server
-order: 2
+highlight: true
 accent: secundario
 image: /assets/images/portainer.webp
 github: https://github.com/ivan321pum/homelab

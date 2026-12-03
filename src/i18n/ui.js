@@ -12,8 +12,9 @@ export const ui = {
 		"meta.description":
 			"Portafolio personal de Iván Sevilla Gómez (ivan321pum), estudiante de ingeniería informática en la UPV rumbo a Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted y Go y Rust como próximos lenguajes.",
 		//Hero
-		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle": "Backend e infraestructura · Estudiante de Ingeniería Informática en la UPV",
+		"hero.title": "Iván Sevilla",
+		"hero.subtitle":
+			"Backend e infraestructura · Estudiante de Ingeniería Informática en la UPV",
 		"hero.scroll": "DESLIZA",
 		//Nav
 		"nav.start": "Inicio",
@@ -38,6 +39,7 @@ export const ui = {
 		//Projects
 		"projects.title": "Mis proyectos",
 		"projects.viewProject": "Ver proyecto",
+		"projects.viewAll": "Ver todos",
 		//Project page
 		"project.back": "Volver a proyectos",
 		//Contact
@@ -64,8 +66,9 @@ export const ui = {
 		"meta.description":
 			"Personal portfolio of Iván Sevilla Gómez (ivan321pum), computer science engineering student at UPV heading towards Site Reliability / Platform Engineering: C, Python, Linux, Docker, a self-hosted homelab and Go and Rust as next languages.",
 		// Hero
-		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle": "Backend & infrastructure · Computer Science Engineering student at UPV",
+		"hero.title": "Iván Sevilla",
+		"hero.subtitle":
+			"Backend & infrastructure · Computer Science Engineering student at UPV",
 		"hero.scroll": "SCROLL",
 		// Nav
 		"nav.start": "Home",
@@ -90,6 +93,7 @@ export const ui = {
 		// Projects
 		"projects.title": "My projects",
 		"projects.viewProject": "View project",
+		"projects.viewAll": "View all",
 		// Project page
 		"project.back": "Back to projects",
 		// Contact
@@ -116,8 +120,9 @@ export const ui = {
 		"meta.description":
 			"Portafoli personal d'Iván Sevilla Gómez (ivan321pum), estudiant d'enginyeria informàtica a la UPV camí al Site Reliability / Platform Engineering: C, Python, Linux, Docker, homelab self-hosted i Go i Rust com a pròxims llenguatges.",
 		//Hero
-		"hero.title": "Iván Sevilla Gómez",
-		"hero.subtitle": "Backend i infraestructura · Estudiant d'Enginyeria Informàtica a la UPV",
+		"hero.title": "Iván Sevilla",
+		"hero.subtitle":
+			"Backend i infraestructura · Estudiant d'Enginyeria Informàtica a la UPV",
 		"hero.scroll": "LLISCA",
 		//Nav
 		"nav.start": "Inici",
@@ -142,6 +147,7 @@ export const ui = {
 		//Projects
 		"projects.title": "Els meus projectes",
 		"projects.viewProject": "Veure projecte",
+		"projects.viewAll": "Veure tots",
 		//Project page
 		"project.back": "Tornar als projectes",
 		//Contact
@@ -168,7 +174,7 @@ export const ui = {
 		"meta.description":
 			"Persoonlijk portfolio van Iván Sevilla Gómez (ivan321pum), informaticastudent aan de UPV op weg naar Site Reliability / Platform Engineering: C, Python, Linux, Docker, een self-hosted homelab en Go en Rust als volgende talen.",
 		//Hero
-		"hero.title": "Iván Sevilla Gómez",
+		"hero.title": "Iván Sevilla",
 		"hero.subtitle": "Backend & infrastructuur · Informaticastudent aan de UPV",
 		"hero.scroll": "SCROLL",
 		//Nav
@@ -194,6 +200,7 @@ export const ui = {
 		//Projects
 		"projects.title": "Mijn projecten",
 		"projects.viewProject": "Project bekijken",
+		"projects.viewAll": "Bekijk alle",
 		//Project page
 		"project.back": "Terug naar projecten",
 		//Contact

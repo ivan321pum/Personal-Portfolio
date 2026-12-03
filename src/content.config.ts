@@ -11,7 +11,7 @@ const projects = defineCollection({
 	loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
 	schema: z.object({
 		id: z.string(),
-		order: z.number(),
+		highlight: z.boolean().default(false),
 		accent: z.enum(["primario", "secundario"]),
 		image: z.string(),
 		github: z.string().url(),

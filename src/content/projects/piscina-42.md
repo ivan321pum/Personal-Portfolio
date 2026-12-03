@@ -1,6 +1,6 @@
 ---
 id: piscina-42
-order: 3
+highlight: true
 accent: primario
 image: /assets/images/piscina-42.webp
 github: https://github.com/ivan321pum/42-piscine

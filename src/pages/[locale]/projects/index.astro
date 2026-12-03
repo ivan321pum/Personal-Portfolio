@@ -1,0 +1,50 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProjectCard from "../../../components/ProjectCard.astro";
+import SectionTitle from "../../../components/react/SectionTitle";
+import { getCollection } from "astro:content";
+import { useTranslations } from "../../../i18n/ui.js";
+
+export async function getStaticPaths() {
+	const locales = ["es", "en", "cat", "nl"];
+	return locales.map((locale) => ({ params: { locale } }));
+}
+
+const lang = Astro.params.locale as "es" | "en" | "cat" | "nl";
+const t = useTranslations(lang);
+const langPath = lang === "cat" ? "cat" : lang;
+const projects = (await getCollection("projects")).sort(
+	(a, b) => a.data.order - b.data.order,
+);
+---
+
+<BaseLayout
+	pageTitle={`${t("projects.title")} | Iván Sevilla Gómez`}
+	pageDescription={t("meta.description")}
+>
+	<section class="flex min-h-screen flex-col justify-center bg-fondo-secundario px-4 py-16">
+		<div class="mx-auto w-full max-w-6xl">
+			<a
+				href={`/${langPath}/#projects`}
+				class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-secundario transition-colors hover:text-primario"
+			>
+				← {t("project.back")}
+			</a>
+
+			<SectionTitle
+				client:visible
+				as="h1"
+				text={t("projects.title")}
+				className="mt-6 text-center font-black uppercase tracking-[0.18em] text-[clamp(1.8rem,4vw,3.4rem)] text-secundario max-md:text-[clamp(1.5rem,7vw,2.4rem)]"
+			/>
+
+			<div
+				class="mt-12 grid grid-cols-3 justify-items-center gap-8 max-lg:grid-cols-2 max-md:grid-cols-1"
+			>
+				{projects.map(({ data: project }, i) => (
+					<ProjectCard project={project} lang={lang} index={i} />
+				))}
+			</div>
+		</div>
+	</section>
+</BaseLayout>

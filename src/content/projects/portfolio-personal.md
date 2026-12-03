@@ -1,6 +1,6 @@
 ---
 id: portfolio-personal
-order: 1
+highlight: true
 accent: primario
 image: /assets/images/og-image.webp
 github: https://github.com/ivan321pum/Personal-Portfolio
